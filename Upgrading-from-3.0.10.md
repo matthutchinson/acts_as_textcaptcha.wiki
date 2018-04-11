@@ -1,4 +1,4 @@
-Due to a relatively [security hole](https://github.com/matthutchinson/acts_as_textcaptcha/issues/15) that could allow bots to by-pass textcaptcha's, it was necessary to re-engineer the gem for the v4.0.0 release.
+Due to a [security hole](https://github.com/matthutchinson/acts_as_textcaptcha/issues/15) that could allow bots to by-pass textcaptcha's, it was necessary to re-engineer the gem for the v4.0.0 release.
 
 Thanks to [Jeffrey Lim](https://github.com/jf) for spotting this and raising the issue. 
 
